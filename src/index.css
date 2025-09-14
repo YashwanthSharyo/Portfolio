@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+html,body,#root{height:100%;}
+body{background:linear-gradient(180deg,#f7fbff,#fff); font-family: Inter, Roboto, Arial}
+.MuiPaper-root{transition:transform .18s ease, box-shadow .18s ease}
+.MuiPaper-root:hover{transform:translateY(-6px)}
+
+/* Hero video fallback */
+.hero-video, video { display: block; }
+@supports (-webkit-mask-image: none) { /* some browsers */ }
+
+/* Smooth image rendering for SVG thumbnails */
+img { image-rendering: auto; }
+
+/* Utility animations */
+.fadeIn { animation: fadeIn .45s ease both }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: translateY(0) } }
+
